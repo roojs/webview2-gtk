@@ -43,6 +43,12 @@ Unicode true
 !insertmacro MUI_UNPAGE_INSTFILES
 !insertmacro MUI_LANGUAGE "English"
 
+Function .onInit
+  CreateDirectory "$INSTDIR"
+  LogSet on
+  LogText "webview2-gtk ${PRODUCT_VERSION}"
+FunctionEnd
+
 Section "webview2-gtk" SecMain
   SectionIn RO
   SetOutPath "$INSTDIR"
